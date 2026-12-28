@@ -1,44 +1,20 @@
 [
   {
     "a": "Leeds United",
-    "d": "26/12/2026",
-    "h": "Aston Villa",
-    "time": "12:30"
-  },
-  {
-    "a": "Sunderland",
-    "d": "26/12/2026",
-    "h": "Everton",
-    "time": "15:00"
+    "d": "29/12/2026",
+    "h": "Hull City",
+    "time": "19:30"
   },
   {
     "a": "Brighton & Hove Albion",
-    "d": "26/12/2026",
-    "h": "Fulham",
-    "time": "15:00"
-  },
-  {
-    "a": "Brentford",
-    "d": "26/12/2026",
-    "h": "Ipswich Town",
-    "time": "15:00"
-  },
-  {
-    "a": "AFC Bournemouth",
-    "d": "26/12/2026",
+    "d": "29/12/2026",
     "h": "Tottenham Hotspur",
-    "time": "15:00"
-  },
-  {
-    "a": "Liverpool",
-    "d": "26/12/2026",
-    "h": "Hull City",
-    "time": "17:30"
+    "time": "19:30"
   },
   {
     "a": "Manchester City",
-    "d": "26/12/2026",
-    "h": "Newcastle United",
-    "time": "20:00"
+    "d": "29/12/2026",
+    "h": "Everton",
+    "time": "20:15"
   }
 ]
